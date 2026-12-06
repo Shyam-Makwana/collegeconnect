@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "collegeconnect",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "collegeconnect", "database_id": "1b08900f-b50f-483c-8c49-171a7af83dea", "migrations_dir": "migrations" }],
+  "routes": [{ "pattern": "collegeconnect.shyammakwana.com", "custom_domain": true }],
+  "vars": { "APP_URL": "https://collegeconnect.shyammakwana.com", "MAIL_FROM": "CollegeConnect <collegeconnect@shyammakwana.com>", "MAIL_REPLY_TO": "hello@shyammakwana.com" },
+  "observability": { "enabled": true }
+}
